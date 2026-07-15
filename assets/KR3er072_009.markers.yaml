@@ -105,10 +105,11 @@ markers:
   - {type: 'tls:seg', offset: 255, content: '', id: KR3er072_jc_000-d10.p2s47}
   - {type: punctuation, offset: 257, content: ：, id: KR3er072_jc_009-bkkpn53}
   - {type: 'tls:seg', offset: 257, content: '', id: KR3er072_jc_000-d10.p2s48}
+  - {type: substitution, offset: 257, original: 勖, replacement: 勗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18321}}
   - {type: punctuation, offset: 259, content: 。, id: KR3er072_jc_009-bkkpn54}
   - {type: xml-element, offset: 259, content: '', id: KR3er072_jc_000-d10p2_end, name: p, role: close, attrs: {'xml:id': KR3er072_jc_000-d10p2}}
   - {type: xml-element, offset: 259, content: '', id: KR3er072_jc_000-d10p4, name: p, role: open, attrs: {'xml:id': KR3er072_jc_000-d10p4}}
   - {type: 'tls:seg', offset: 259, content: '', id: KR3er072_jc_000-d10.p4s1}
   - {type: xml-element, offset: 274, content: '', id: KR3er072_jc_000-d10p4_end, name: p, role: close, attrs: {'xml:id': KR3er072_jc_000-d10p4}}
   back: []
-hash: sha256:21996fb590b1a8aeabb71a565e47357bb988dc0aee8c837034ff93e769a192dd
+hash: sha256:b7c714f97b555bbeb6f28a63ee24bc0cd376b24e7596b3ae53ce59cfccbcf21a
